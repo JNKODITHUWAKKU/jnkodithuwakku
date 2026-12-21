@@ -1,6 +1,6 @@
 ## Hi there! 👋
 
-I'm Janidu. I build projects across data analysis, data engineering, and machine learning.
+I'm Janidu. I build projects across AI, machine learning, data analysis and data engineering.
 
 I like following a problem all the way through, from understanding what a business needs to making sense of the data and building something useful from it.
 
